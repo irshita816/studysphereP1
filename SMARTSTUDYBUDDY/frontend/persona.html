@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PersonaPrep - StudySphere</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>StudySphere - PersonaPrep</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="persona.html">PersonaPrep</a>
+      <a href="classcatcher.html">ClassCatcher</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Discover Your Study Persona</h2>
+    <p>Answer a few questions to get personalized study recommendations.</p>
+  </section>
+
+  <section class="features">
+    <form id="personaForm">
+      <label>Q1: Do you prefer diagrams (A) or reading (B)?</label>
+      <select id="q1">
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+        <option>D</option>
+      </select><br><br>
+
+      <label>Q2: Do you understand concepts faster by listening (A) or practicing (B)?</label>
+      <select id="q2">
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+        <option>D</option>
+      </select><br><br>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <pre id="personaResult"></pre>
+  </section>
+
+  <footer>
+    <p>© 2025 StudySphere. Built with  by Irshita Priya</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
